@@ -4,9 +4,9 @@ Fork this repository once for your team and use the fork as the single record of
 
 ## Project information
 
-- **Project title:** [Replace with your project title]
+- **Project title:** Using Online Customer Ratings to Examine Restaurant Health Inspection Results
 - **Team members:** Raffaella Alpaca, Angel Pavu, Helen Ayalew
-- **Repository URL:** [Replace with the URL of your team's fork]
+- **Repository URL:** https://github.com/hwayalew/ds3001_team1_project
 
 ## Repository structure
 
