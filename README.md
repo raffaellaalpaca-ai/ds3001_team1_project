@@ -5,7 +5,7 @@ Fork this repository once for your team and use the fork as the single record of
 ## Project information
 
 - **Project title:** [Replace with your project title]
-- **Team members:** [Replace with names]
+- **Team members:** Raffaella Alpaca, Angel Pavu, Helen Ayalew
 - **Repository URL:** [Replace with the URL of your team's fork]
 
 ## Repository structure
